@@ -1,256 +1,934 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uz">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Keto Kickstart Package - Free Trial</title>
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- FontAwesome Icons CDN -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- Google Fonts Inter -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
-    
-    <style>
-        body {
-            font-family: 'Inter', sans-serif;
-            /* Bright sunny sky and golden clouds background */
-            background: linear-gradient(to bottom, rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0.05)), 
-                        url('https://images.unsplash.com/photo-1513002749550-c59d786b8e6c?q=80&w=1920&auto=format&fit=crop');
-            background-size: cover;
-            background-position: center top;
-            background-attachment: fixed;
-            min-height: 100vh;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080b12">
+<meta name="description" content="BeamNG.drive orqali YouTube kontent yaratishni o‘rganing. YouTube Ekspert yopiq kanaliga qo‘shiling!">
+<title>YouTube Ekspert — Oyiga $3000 maqsad sari</title>
 
-        /* Animated striped progress bar */
-        .progress-striped {
-            background-image: linear-gradient(
-                135deg,
-                rgba(255, 255, 255, 0.3) 25%,
-                transparent 25%,
-                transparent 50%,
-                rgba(255, 255, 255, 0.3) 50%,
-                rgba(255, 255, 255, 0.3) 75%,
-                transparent 75%,
-                transparent
-            );
-            background-size: 2rem 2rem;
-            animation: progress-move 2s linear infinite;
-        }
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
-        @keyframes progress-move {
-            0% { background-position: 0 0; }
-            100% { background-position: 2rem 0; }
-        }
+<style>
+:root {
+  --bg: #080b12;
+  --card: #111724;
+  --green: #b5ff45;
+  --purple: #8b5cf6;
+  --white: #f5f7fb;
+  --muted: #9ca8b9;
+}
 
-        /* Octagon STOP Hand Badge */
-        .stop-sign {
-            width: 72px;
-            height: 72px;
-            background-color: #d90429;
-            clip-path: polygon(30% 0%, 70% 0%, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0% 70%, 0% 30%);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
-            border: 3px solid #ffffff;
-            flex-shrink: 0;
-        }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
-        /* High conversion orange CTA button styling */
-        .btn-orange-cta {
-            background: linear-gradient(180deg, #ff9f00 0%, #ff7700 50%, #e65c00 100%);
-            border: 1px solid #cc5200;
-            box-shadow: 0 6px 16px rgba(230, 92, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.6);
-            transition: all 0.2s ease-in-out;
-        }
+html { scroll-behavior: smooth; }
 
-        .btn-orange-cta:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 8px 22px rgba(230, 92, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.7);
-            background: linear-gradient(180deg, #ffaa14 0%, #ff8000 50%, #f06300 100%);
-        }
+body {
+  background: var(--bg);
+  color: var(--white);
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+}
 
-        .btn-orange-cta:active {
-            transform: translateY(1px);
-            box-shadow: 0 3px 8px rgba(230, 92, 0, 0.4);
-        }
+a { text-decoration: none; color: inherit; }
 
-        /* 60 Days Guarantee Gold Badge */
-        .gold-seal {
-            background: radial-gradient(circle, #fce055 0%, #dfac16 70%, #a37200 100%);
-            border-radius: 50%;
-            border: 3px dashed #7a5400;
-            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
-        }
-    </style>
+.container {
+  width: min(1160px, 90%);
+  margin: auto;
+}
+
+/* NAVBAR */
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(8,11,18,.88);
+  backdrop-filter: blur(18px);
+  border-bottom: 1px solid #ffffff12;
+}
+
+.nav {
+  height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 21px;
+  font-weight: 900;
+  letter-spacing: -1px;
+}
+
+.logo span { color: var(--green); }
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: var(--muted);
+  font-size: 13px;
+  transition: .3s;
+}
+
+.nav-links a:hover { color: var(--green); }
+
+.nav-btn {
+  background: var(--green);
+  color: #10150b;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-weight: 800;
+  font-size: 13px;
+}
+
+.menu-btn {
+  display: none;
+  background: none;
+  border: 0;
+  color: white;
+  font-size: 27px;
+  cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+  position: relative;
+  padding: 105px 0 90px;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  background: var(--purple);
+  filter: blur(180px);
+  opacity: .18;
+  right: -150px;
+  top: 0;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 850px;
+  margin: auto;
+  text-align: center;
+}
+
+.tag {
+  display: inline-block;
+  color: var(--green);
+  border: 1px solid #b5ff4533;
+  background: #b5ff4510;
+  padding: 10px 17px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.hero h1 {
+  font-size: clamp(36px, 6.5vw, 72px);
+  line-height: 1.08;
+  letter-spacing: -3px;
+  font-weight: 900;
+}
+
+.hero h1 span {
+  color: var(--green);
+}
+
+.hero p {
+  max-width: 650px;
+  margin: 25px auto;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.btn-primary {
+  display: inline-block;
+  background: var(--green);
+  color: #10150b;
+  padding: 17px 27px;
+  border-radius: 12px;
+  font-weight: 900;
+  transition: .3s;
+}
+
+.btn-primary:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 35px #b5ff4533;
+}
+
+.btn-secondary {
+  display: inline-block;
+  border: 1px solid #ffffff25;
+  padding: 17px 27px;
+  border-radius: 12px;
+  color: white;
+  font-weight: 700;
+  transition: .3s;
+}
+
+.btn-secondary:hover { border-color: var(--green); }
+
+/* GAME IMAGE */
+
+.game-image {
+  margin: 65px auto 0;
+  max-width: 950px;
+  height: 420px;
+  border-radius: 25px;
+  overflow: hidden;
+  border: 1px solid #ffffff20;
+  position: relative;
+  box-shadow: 0 30px 100px #0009;
+}
+
+.game-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.image-label {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  background: #080b12d9;
+  padding: 13px 18px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* GENERAL SECTIONS */
+
+section { padding: 85px 0; }
+
+.section-title {
+  text-align: center;
+  font-size: clamp(28px, 4vw, 43px);
+  font-weight: 900;
+  letter-spacing: -1.5px;
+  margin-bottom: 15px;
+}
+
+.section-subtitle {
+  text-align: center;
+  color: var(--muted);
+  line-height: 1.7;
+  max-width: 650px;
+  margin: 0 auto 45px;
+}
+
+/* CARDS */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid #ffffff0d;
+  border-radius: 18px;
+  padding: 28px;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-7px);
+  border-color: #b5ff4544;
+}
+
+.card-icon {
+  font-size: 35px;
+  margin-bottom: 20px;
+}
+
+.card h3 {
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.card p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* COURSE */
+
+.course {
+  background: linear-gradient(135deg, #111724, #17132a);
+  border-top: 1px solid #ffffff0d;
+  border-bottom: 1px solid #ffffff0d;
+}
+
+.course-list {
+  max-width: 760px;
+  margin: auto;
+}
+
+.course-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 17px;
+  padding: 19px;
+  margin-bottom: 12px;
+  background: #ffffff06;
+  border: 1px solid #ffffff0c;
+  border-radius: 13px;
+}
+
+.check {
+  color: var(--green);
+  font-size: 22px;
+  font-weight: 900;
+}
+
+.course-item p {
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+/* PRICE */
+
+.price-box {
+  max-width: 530px;
+  margin: auto;
+  background: linear-gradient(145deg, #18251a, #121a24);
+  border: 1px solid #b5ff4555;
+  border-radius: 25px;
+  padding: 40px;
+  text-align: center;
+  box-shadow: 0 20px 80px #b5ff4510;
+}
+
+.price-tag {
+  display: inline-block;
+  background: #b5ff4518;
+  color: var(--green);
+  padding: 9px 15px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.price {
+  font-size: clamp(43px, 7vw, 65px);
+  font-weight: 900;
+  margin: 20px 0 8px;
+  letter-spacing: -3px;
+}
+
+.price small {
+  font-size: 19px;
+  letter-spacing: 0;
+}
+
+.price-box p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.price-box .btn-primary {
+  display: block;
+}
+
+/* STEPS */
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+.step {
+  padding: 23px;
+  background: var(--card);
+  border-radius: 15px;
+  border: 1px solid #ffffff10;
+}
+
+.step-number {
+  color: var(--green);
+  font-size: 28px;
+  font-weight: 900;
+  margin-bottom: 14px;
+}
+
+.step h3 {
+  font-size: 15px;
+  margin-bottom: 9px;
+}
+
+.step p {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+/* FAQ */
+
+.faq {
+  max-width: 750px;
+  margin: auto;
+}
+
+.faq-item {
+  background: var(--card);
+  border: 1px solid #ffffff12;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+
+.faq-question {
+  width: 100%;
+  padding: 20px;
+  color: white;
+  background: none;
+  border: 0;
+  text-align: left;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.faq-answer {
+  display: none;
+  padding: 0 20px 20px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.faq-item.active .faq-answer { display: block; }
+
+.faq-item.active .faq-question span { color: var(--green); }
+
+/* FINAL CTA */
+
+.final-cta {
+  text-align: center;
+  background: radial-gradient(ellipse at center, #8b5cf626, transparent 65%);
+}
+
+.final-cta h2 {
+  font-size: clamp(30px, 5vw, 48px);
+  font-weight: 900;
+  margin-bottom: 20px;
+}
+
+.final-cta p {
+  color: var(--muted);
+  margin-bottom: 30px;
+  line-height: 1.8;
+}
+
+.disclaimer {
+  color: #7e8999;
+  font-size: 12px;
+  line-height: 1.7;
+  margin-top: 25px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* FOOTER */
+
+footer {
+  border-top: 1px solid #ffffff12;
+  padding: 30px 0;
+  text-align: center;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* ANIMATIONS */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(25px);
+  transition: opacity .7s ease, transform .7s ease;
+}
+
+.reveal.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 900px) {
+  .cards { grid-template-columns: repeat(2, 1fr); }
+  .steps { grid-template-columns: repeat(2, 1fr); }
+  .game-image { height: 350px; }
+}
+
+@media(max-width: 600px) {
+  .nav { height: 65px; }
+
+  .menu-btn { display: block; }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 65px;
+    left: 0;
+    width: 100%;
+    padding: 25px 5%;
+    background: #101521;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 22px;
+    border-bottom: 1px solid #ffffff15;
+  }
+
+  .nav-links.open { display: flex; }
+
+  .nav-btn { text-align: center; }
+
+  .hero { padding: 75px 0 50px; }
+
+  .hero h1 { letter-spacing: -1.5px; }
+
+  .hero p { font-size: 14px; }
+
+  .hero-buttons { flex-direction: column; }
+
+  .hero-buttons a { text-align: center; }
+
+  .game-image {
+    height: 230px;
+    margin-top: 40px;
+    border-radius: 15px;
+  }
+
+  section { padding: 60px 0; }
+
+  .cards { grid-template-columns: 1fr; }
+
+  .steps { grid-template-columns: 1fr 1fr; }
+
+  .step { padding: 17px; }
+
+  .price-box { padding: 28px 20px; }
+
+  .course-item { padding: 15px; }
+}
+
+@media(max-width: 360px) {
+  .steps { grid-template-columns: 1fr; }
+}
+</style>
 </head>
-<body class="py-6 md:py-12 px-3 sm:px-4">
 
-    <!-- Central Card Layout -->
-    <main class="max-w-[860px] mx-auto bg-white/95 backdrop-blur-md rounded-lg shadow-2xl overflow-hidden border border-white/80">
-        
-        <!-- Top Progress Bar -->
-        <div class="w-full bg-gray-200 h-7 overflow-hidden relative">
-            <div class="bg-red-600 h-full w-[50%] progress-striped flex items-center justify-center text-white text-xs sm:text-sm font-bold tracking-wide">
-                50% Complete...
-            </div>
-        </div>
+<body>
 
-        <!-- Warning Section -->
-        <div class="p-4 sm:p-6 md:p-8 text-center sm:text-left flex flex-col sm:flex-row items-center gap-4 sm:gap-6 border-b border-gray-100">
-            <!-- Red Stop Sign Icon -->
-            <div class="stop-sign">
-                <i class="fa-solid fa-hand text-white text-3xl"></i>
-            </div>
-            
-            <!-- Headline Text -->
-            <div class="text-gray-900 leading-snug sm:leading-relaxed">
-                <h1 class="text-lg sm:text-xl md:text-2xl font-extrabold tracking-tight">
-                    <span class="bg-yellow-300 px-1.5 py-0.5 rounded text-black font-black uppercase mr-1">IMPORTANT:</span>
-                    Watch This Video In Full Right Now. Your Access Link To Download Your Keto Recipes Will Appear At The <span class="underline decoration-2 underline-offset-4 decoration-black">End Of Your Video.</span>
-                </h1>
-            </div>
-        </div>
+<header>
+  <div class="container nav">
+    <a href="#" class="logo">YOUTUBE<span>EKSPERT.</span></a>
 
-        <!-- Main Video Container -->
-        <!-- Main Video Container -->
-        <div class="p-2 sm:p-4 bg-gray-50/80">
-            <div class="relative w-full aspect-video bg-black rounded overflow-hidden shadow-lg" id="main-video-player">
-                <iframe 
-                    class="w-full h-full border-0" 
-                    src="https://www.youtube.com/embed/HBuqI_IMsSY?rel=0&autoplay=0" 
-                    title="Keto Recipes | Claudia Caldwell" 
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-                    allowfullscreen>
-                </iframe>
-            </div>
-        </div>
+    <button class="menu-btn" id="menuBtn" aria-label="Menyu">☰</button>
 
-        <!-- Red Package Banner -->
-        <div class="bg-red-600 text-white font-black text-center py-3.5 px-4 text-base sm:text-xl md:text-2xl shadow-inner">
-            Get Ready To Download Your Keto Kickstart Package...
-        </div>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">Afzalliklar</a>
+      <a href="#course">Darslar</a>
+      <a href="#price">Narx</a>
+      <a href="#faq">Savollar</a>
+      <a href="https://t.me/YouTubeeksperti" target="_blank" class="nav-btn">Kanalga qo‘shilish ↗</a>
+    </nav>
+  </div>
+</header>
 
-        <!-- Date Expiration Subtitle -->
-        <div class="text-center py-3 text-gray-800 text-sm sm:text-base font-semibold">
-            Your Recipes Can't Be Guaranteed Past <span id="dynamic-date" class="text-red-600 font-bold">Sep 22, 2026</span>
-        </div>
+<main>
 
-        <!-- Divider -->
-        <div class="text-center text-gray-400 font-medium text-sm my-1">
-            - or -
-        </div>
+<!-- HERO -->
 
-<!-- Call To Action Button Section -->
-        <div class="px-4 sm:px-10 py-4 text-center">
-            <a href="https://www.claudiacaldwell.com/oto-uf61a?el=splittest-1214-bradflow-control#aff=Cimixs" 
-               target="_blank" 
-               rel="noopener noreferrer" 
-               class="btn-orange-cta w-full max-w-[650px] py-4 px-4 sm:px-8 rounded-lg text-white font-extrabold text-xl sm:text-2xl md:text-3xl flex items-center justify-center gap-3 sm:gap-4 mx-auto tracking-tight cursor-pointer no-underline block">
-                <i class="fa-solid fa-cart-shopping text-2xl sm:text-3xl"></i>
-                <div class="flex flex-col text-left sm:text-center">
-                    <span class="drop-shadow-sm">YES! I Want To Start My Free TRIAL</span>
-                    <span class="text-yellow-100 font-normal text-xs sm:text-base opacity-95">Pay $0 now, and $29 after 7 days</span>
-                </div>
-            </a>
-        </div>
-        <!-- Guarantee Badge Box -->
-        <div class="px-4 sm:px-12 py-6">
-            <div class="border border-gray-300 rounded-lg p-4 sm:p-6 flex flex-col sm:flex-row items-center gap-4 sm:gap-6 bg-white shadow-sm">
-                <!-- Gold Guarantee Icon -->
-                <div class="gold-seal w-24 h-24 sm:w-28 sm:h-28 flex-shrink-0 flex flex-col items-center justify-center text-center p-2 text-yellow-950 font-black leading-tight">
-                    <span class="text-xs uppercase font-extrabold tracking-tighter">Money Back</span>
-                    <span class="text-2xl sm:text-3xl font-black">60</span>
-                    <span class="text-[10px] uppercase font-bold tracking-widest">DAYS</span>
-                    <span class="text-[8px] uppercase tracking-tighter">ASSURED</span>
-                </div>
-                
-                <!-- Guarantee Description -->
-                <div class="text-gray-700 text-xs sm:text-sm leading-relaxed text-center sm:text-left">
-                    Rest easy knowing that all purchases are backed by our <strong class="text-gray-900 font-bold">60-day money-back guarantee</strong>. If for any reason you're not satisfied with your product, simply contact us at <a href="mailto:info@cj-caldwell.com" class="text-gray-900 font-bold underline hover:text-red-600 transition-colors">info@cj-caldwell.com</a> for a hassle-free refund.
-                </div>
-            </div>
-        </div>
+<div class="hero">
+  <div class="container">
+    <div class="hero-content">
 
-        <!-- Testimonials Section -->
-        <div class="bg-gray-50/90 pt-8 pb-10 px-4 border-t border-gray-200/80">
-            <h2 class="text-xl sm:text-2xl md:text-3xl font-black text-gray-900 text-center mb-6 tracking-tight">
-                What Other People Say About Our Meal Plan:
-            </h2>
+      <div class="tag">🚀 YOUTUBE ORQALI YANGI IMKONIYATLAR</div>
 
-<!-- Main Video Container -->
-<div class="p-2 sm:p-4 bg-gray-50/80">
-    <div class="relative w-full aspect-video bg-black rounded overflow-hidden shadow-lg" id="main-video-player">
-        <iframe 
-            class="w-full h-full border-0" 
-            src="https://www.youtube.com/embed/uwYORpC_oOk" 
-            title="Video Player"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-            allowfullscreen>
-        </iframe>
+      <h1>
+        YOUTUBE'DA OYIGA
+        <span>$3000</span>
+        DAROMAD MAQSADIGA!
+      </h1>
+
+      <p>
+        BeamNG.drive o‘yini orqali qiziqarli videolar yarating,
+        xalqaro auditoriyaga chiqing va YouTube rivojlantirish
+        sirlarini o‘zbek tilida o‘rganing!
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#price" class="btn-primary">🔥 Hoziroq boshlash</a>
+        <a href="#course" class="btn-secondary">Dastur bilan tanishish ↓</a>
+      </div>
+
     </div>
+
+    <div class="game-image">
+      <img
+        src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1400&q=85"
+        alt="Avtomobil va avtomobil kontenti"
+      >
+      <div class="image-label">🎮 BEAMNG.DRIVE CONTENT CREATION</div>
+    </div>
+  </div>
 </div>
 
-</div>
+<!-- ABOUT -->
+
+<section id="about">
+  <div class="container">
+
+    <h2 class="section-title reveal">NIMA UCHUN BEAMNG.DRIVE?</h2>
+    <p class="section-subtitle reveal">
+      Bu o‘yin orqali YouTube uchun turli xil kreativ
+      va qiziqarli avtomobil videolarini yaratish mumkin.
+    </p>
+
+    <div class="cards">
+
+      <div class="card reveal">
+        <div class="card-icon">🚗</div>
+        <h3>Crash-test videolar</h3>
+        <p>Turli avtomobillar ishtirokida qiziqarli avariya va sinov videolarini tayyorlang.</p>
+      </div>
+
+      <div class="card reveal">
+        <div class="card-icon">💥</div>
+        <h3>Original kontent</h3>
+        <p>O‘z g‘oyalaringiz asosida noodatiy va tomoshabop videolar yarating.</p>
+      </div>
+
+      <div class="card reveal">
+        <div class="card-icon">🌍</div>
+        <h3>Xalqaro auditoriya</h3>
+        <p>Turli mamlakatlardagi tomoshabinlarga mo‘ljallangan kontent ishlab chiqing.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- COURSE -->
+
+<section class="course" id="course">
+  <div class="container">
+
+    <h2 class="section-title reveal">🔐 SIZNI NIMALAR KUTMOQDA?</h2>
+
+    <p class="section-subtitle reveal">
+      Yopiq kanalda YouTube bo‘yicha bosqichma-bosqich
+      qo‘llanmalar va darslar bilan tanishing.
+    </p>
+
+    <div class="course-list">
+
+      <div class="course-item reveal">
+        <span class="check">✓</span>
+        <p>YouTube kanalini noldan ochish.</p>
+      </div>
+
+      <div class="course-item reveal">
+        <span class="check">✓</span>
+        <p>Kanalni to‘g‘ri sozlash va rivojlantirish.</p>
+      </div>
+
+      <div class="course-item reveal">
+        <span class="check">✓</span>
+        <p>BeamNG.drive o‘yinini kontent yaratishga tayyorlash.</p>
+      </div>
+
+      <div class="course-item reveal">
+        <span class="check">✓</span>
+        <p>Qiziqarli va ommabop videolar tayyorlash.</p>
+      </div>
+
+      <div class="course-item reveal">
+        <span class="check">✓</span>
+        <p>YouTube'ga videolar joylash va optimallashtirish.</p>
+      </div>
+
+      <div class="course-item reveal">
+        <span class="check">✓</span>
+        <p>Monetizatsiya talablari va unga tayyorgarlik.</p>
+      </div>
+
+      <div class="course-item reveal">
+        <span class="check">✓</span>
+        <p>YouTube orqali daromad olish strategiyalari.</p>
+      </div>
+
+    </div>
+
+    <p style="text-align:center;color:var(--green);margin-top:30px;font-weight:700">
+      🔥 Barcha ma'lumotlar o‘zbek tilida!
+    </p>
+
+  </div>
+</section>
+
+<!-- PRICE -->
+
+<section id="price">
+  <div class="container">
+
+    <h2 class="section-title reveal">🎁 YOPIQ KANALGA A'ZO BO‘LING</h2>
+
+    <p class="section-subtitle reveal">
+      Barcha darslar va qo‘llanmalardan foydalanish imkoniyati.
+    </p>
+
+    <div class="price-box reveal">
+
+      <div class="price-tag">MAXSUS TAKLIF</div>
+
+      <div class="price">25 000 <small>so‘m</small></div>
+
+      <p>
+        Bir martalik kirish to‘lovi.
+        To‘lov tasdiqlangandan so‘ng yopiq kanalga qo‘shilasiz.
+      </p>
+
+      <a href="https://t.me/YouTubeeksperti"
+         target="_blank"
+         class="btn-primary">
+         🚀 KANALGA QO‘SHILISH
+      </a>
+
+      <p style="margin-top:18px;margin-bottom:0;font-size:12px">
+        🔒 Admin orqali to‘lov va kirish tasdiqlanadi.
+      </p>
+
+    </div>
+  </div>
+</section>
+
+<!-- HOW TO JOIN -->
+
+<section>
+  <div class="container">
+
+    <h2 class="section-title reveal">QANDAY QO‘SHILISH MUMKIN?</h2>
+
+    <p class="section-subtitle reveal">
+      Atigi 4 ta oddiy qadam!
+    </p>
+
+    <div class="steps">
+
+      <div class="step reveal">
+        <div class="step-number">01</div>
+        <h3>Admin bilan bog‘laning</h3>
+        <p>Telegram orqali adminimizga murojaat qiling.</p>
+      </div>
+
+      <div class="step reveal">
+        <div class="step-number">02</div>
+        <h3>To‘lov qiling</h3>
+        <p>25 000 so‘m miqdorida to‘lovni amalga oshiring.</p>
+      </div>
+
+      <div class="step reveal">
+        <div class="step-number">03</div>
+        <h3>Chekni yuboring</h3>
+        <p>To‘lov chekini adminimizga jo‘nating.</p>
+      </div>
+
+      <div class="step reveal">
+        <div class="step-number">04</div>
+        <h3>Kanalga kiring</h3>
+        <p>To‘lov tasdiqlangach, yopiq kanalga qo‘shiling.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+
+<section id="faq">
+  <div class="container">
+
+    <h2 class="section-title reveal">KO‘P BERILADIGAN SAVOLLAR</h2>
+
+    <p class="section-subtitle reveal">
+      Sizni qiziqtirgan savollarga javoblar.
+    </p>
+
+    <div class="faq">
+
+      <div class="faq-item">
+        <button class="faq-question">
+          BeamNG.drive bilish shartmi?
+          <span>＋</span>
+        </button>
+        <div class="faq-answer">
+          Yo‘q. O‘yinni endi boshlayotganlar uchun ham
+          bosqichma-bosqich o‘rganish materiallari mavjud.
         </div>
+      </div>
 
-        <!-- Footer -->
-        <footer class="bg-gray-100 py-4 text-center text-xs text-gray-500 border-t border-gray-200 px-4">
-            <p>© <span id="year">2026</span> Keto Kickstart Package. All rights reserved.</p>
-        </footer>
+      <div class="faq-item">
+        <button class="faq-question">
+          Darslar qaysi tilda?
+          <span>＋</span>
+        </button>
+        <div class="faq-answer">
+          Barcha ma'lumotlar o‘zbek tilida tushuntiriladi.
+        </div>
+      </div>
 
-    </main>
+      <div class="faq-item">
+        <button class="faq-question">
+          25 000 so‘m qanday to‘lanadi?
+          <span>＋</span>
+        </button>
+        <div class="faq-answer">
+          Telegram orqali admin bilan bog‘lanasiz.
+          To‘lov usuli va rekvizitlarni admin taqdim etadi.
+        </div>
+      </div>
 
-    <script>
-        // Set dynamic tomorrow date for scarcity effect
-        function updateDynamicDate() {
-            const dateElement = document.getElementById('dynamic-date');
-            if (!dateElement) return;
+      <div class="faq-item">
+        <button class="faq-question">
+          Oyiga $3000 daromad kafolatlanadimi?
+          <span>＋</span>
+        </button>
+        <div class="faq-answer">
+          Yo‘q. $3000 — maqsad. Daromad kontent sifati,
+          auditoriya, reklama bozori va monetizatsiya
+          natijalariga bog‘liq.
+        </div>
+      </div>
 
-            const today = new Date();
-            const targetDate = new Date(today);
-            targetDate.setDate(today.getDate() + 1);
+    </div>
+  </div>
+</section>
 
-            const options = { month: 'short', day: 'numeric', year: 'numeric' };
-            const formattedDate = targetDate.toLocaleDateString('en-US', options);
-            
-            dateElement.textContent = formattedDate;
-        }
+<!-- FINAL CTA -->
 
-        // Set dynamic copyright year
-        function updateYear() {
-            const yearElement = document.getElementById('year');
-            if (yearElement) {
-                yearElement.textContent = new Date().getFullYear();
-            }
-        }
+<section class="final-cta">
+  <div class="container reveal">
 
-        // Action simulator for CTA button
-        function handleCheckout() {
-            const button = event.currentTarget;
-            button.style.transform = "scale(0.98)";
-            setTimeout(() => {
-                button.style.transform = "";
-                alert("Redirecting to 7-Day Free Trial Checkout Page...");
-            }, 150);
-        }
+    <h2>BIRINCHI QADAMNI BUGUN TASHLANG! 🚀</h2>
 
-        // Initialize elements on DOM load
-        window.addEventListener('DOMContentLoaded', () => {
-            updateDynamicDate();
-            updateYear();
+    <p>
+      YouTube'da o‘z kanalingizni rivojlantirishni xohlaysizmi?
+      Imkoniyatni o‘rganing va harakatni boshlang!
+    </p>
 
-            // Video player click simulations
-            document.getElementById('main-video-player')?.addEventListener('click', () => {
-                alert("Playing Main Video Sales Letter (VSL)...");
-            });
+    <a href="https://t.me/YouTubeeksperti"
+       target="_blank"
+       class="btn-primary">
+       👉 ADMIN BILAN BOG‘LANISH
+    </a>
 
-            document.getElementById('testimonial-video-player')?.addEventListener('click', () => {
-                alert("Playing Customer Testimonial Video...");
-            });
-        });
-    </script>
+    <div class="disclaimer">
+      ⚠️ $3000 — erishish ko‘zlangan daromad maqsadi,
+      kafolatlangan foyda emas. Natija kontent sifati,
+      auditoriya va YouTube monetizatsiyasi talablariga bog‘liq.
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="logo">YOUTUBE<span>EKSPERT.</span></div>
+    <p style="margin-top:12px">
+      © 2026 YouTube Ekspert. Barcha huquqlar himoyalangan.
+    </p>
+  </div>
+</footer>
+
+<script>
+
+// MOBILE MENU
+
+const menuBtn = document.getElementById('menuBtn');
+const navLinks = document.getElementById('navLinks');
+
+menuBtn.addEventListener('click', () => {
+  navLinks.classList.toggle('open');
+  menuBtn.textContent = navLinks.classList.contains('open') ? '✕' : '☰';
+});
+
+document.querySelectorAll('.nav-links a').forEach(link => {
+  link.addEventListener('click', () => {
+    navLinks.classList.remove('open');
+    menuBtn.textContent = '☰';
+  });
+});
+
+// FAQ
+
+document.querySelectorAll('.faq-question').forEach(button => {
+  button.addEventListener('click', () => {
+    const item = button.parentElement;
+    item.classList.toggle('active');
+
+    const symbol = button.querySelector('span');
+    symbol.textContent = item.classList.contains('active') ? '−' : '＋';
+  });
+});
+
+// SCROLL ANIMATION
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('show');
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+
+document.querySelectorAll('.reveal').forEach(element => {
+  observer.observe(element);
+});
+
+</script>
+
 </body>
 </html>
